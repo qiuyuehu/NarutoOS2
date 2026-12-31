@@ -1,3 +1,7 @@
+> [!IMPORTANT]
+> **仓库已迁移**：由于原账号访问问题，本项目已永久迁移至新仓库 **[ZhiyanYe/NarutoOS2](https://github.com/ZhiyanYe/NarutoOS2)**。
+> 后续所有版本更新、安装包下载与问题反馈请前往新仓库：https://github.com/ZhiyanYe/NarutoOS2
+
 <div align="center">
 
 <img src="assets/AppIcon.png" width="128" height="128" alt="Naruto OS 2">
